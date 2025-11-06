@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a8a54300-4c9e-4be7-b8cc-cb34895fd2aa"
+      }
+    },
+    "owner": "ugarz"
   }
 }
